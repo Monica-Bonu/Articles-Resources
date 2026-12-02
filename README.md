@@ -4,4 +4,4 @@ If you attended COP31, you might have been at some of the negotiations. Perhaps 
 
 **Read the full article:** [Article title](ARTICLE_LINK_HERE)
 
-**Sources:** [Full list of sources](SOURCES_LINK_HERE)
+**Sources:** [Full list of sources]([SOURCES_LINK_HERE](https://www.linkedin.com/pulse/cop31-success-failure-something-between-monica-bonu-dryye/))
